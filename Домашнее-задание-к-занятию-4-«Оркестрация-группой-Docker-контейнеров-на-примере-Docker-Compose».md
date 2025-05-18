@@ -21,3 +21,6 @@ https://hub.docker.com/repository/docker/ricksick/custom-nginx/general
 
 # Задача 4
 ***
+![image](https://github.com/user-attachments/assets/4375bf4e-d155-49e4-b512-66563c83d120)
+![image](https://github.com/user-attachments/assets/9930ac3b-6c01-4548-aa23-b67f5c9892c1)
+![image](https://github.com/user-attachments/assets/99df54e0-5a3b-4681-a9e7-05f96880bfe8)
