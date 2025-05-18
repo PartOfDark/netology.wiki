@@ -24,3 +24,17 @@ https://hub.docker.com/repository/docker/ricksick/custom-nginx/general
 ![image](https://github.com/user-attachments/assets/4375bf4e-d155-49e4-b512-66563c83d120)
 ![image](https://github.com/user-attachments/assets/9930ac3b-6c01-4548-aa23-b67f5c9892c1)
 ![image](https://github.com/user-attachments/assets/99df54e0-5a3b-4681-a9e7-05f96880bfe8)
+
+# Задача 5
+***
+![image](https://github.com/user-attachments/assets/253c6f23-aa6c-46cc-8664-7b5209e01183)
+Compose prefers the canonical compose.yaml.
+![image](https://github.com/user-attachments/assets/3b96ad1a-39fe-4deb-8bee-647b7bed1e67)
+![image](https://github.com/user-attachments/assets/45bf8e06-dd66-4772-a8ef-4bcf4a175276)
+![image](https://github.com/user-attachments/assets/561d822d-c0d3-436f-9175-69bf88377624)
+![image](https://github.com/user-attachments/assets/cb41c6c6-ee48-4c5a-8116-37a3dc1550cd)
+
+говорится, что найдены осиротевшие контейнеры, если запустить с флагом --remove-orphans, то удалятся соответствующие контейнеры.
+![image](https://github.com/user-attachments/assets/b7dbfbdf-eca3-496f-a2c8-6160f2c5a9c9)
+
+Как видим, контейнеры и сеть были удалены.
