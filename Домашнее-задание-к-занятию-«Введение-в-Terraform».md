@@ -14,3 +14,7 @@ personal.auto.tfvars
 ![image](https://github.com/user-attachments/assets/f0f5348c-44a0-4f70-9a4e-14b282967e68)
 
 
+***
+# Задание 2
+
+
