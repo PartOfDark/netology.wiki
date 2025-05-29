@@ -16,5 +16,14 @@ personal.auto.tfvars
 
 ***
 # Задание 2
+Это было интересно конечно, но чет пришлось попотеть)
+Что последовательность для запуска:
+1)terraform apply -target=yandex_compute_instance.vm
+*Поднимаем вм, устанавливаем докер, подключаемся по ssh*
+2)terraform apply
+*качаем имедж, поднимаем контейнер с mysql*
+3)Заходим в контейнер, проверяем env 
+![image](https://github.com/user-attachments/assets/ea448e2f-d34b-4689-a2b8-7336c10e3d0f)
+
 
 
