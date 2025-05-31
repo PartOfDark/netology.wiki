@@ -30,3 +30,7 @@ standard!
 
 ***
 # Задание 5
+![image](https://github.com/user-attachments/assets/cd6dd9fb-c09c-4ce7-9702-6b2ce6521a59)
+
+***
+# Задание 6
