@@ -36,4 +36,5 @@ standard!
 # Задание 6
 ![image](https://github.com/user-attachments/assets/1641ec6d-4424-4726-9980-38546e12d94a)
 ![image](https://github.com/user-attachments/assets/8ae32995-95c8-4e06-a974-1f618435d242)
+![image](https://github.com/user-attachments/assets/04d878d2-7e77-4bee-8739-512eebc8540f)
 
