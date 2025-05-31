@@ -38,3 +38,11 @@ standard!
 ![image](https://github.com/user-attachments/assets/8ae32995-95c8-4e06-a974-1f618435d242)
 ![image](https://github.com/user-attachments/assets/04d878d2-7e77-4bee-8739-512eebc8540f)
 
+***
+# Задание 7
+local.test_list[1]
+![image](https://github.com/user-attachments/assets/13a7406a-a8a5-4ae0-85e7-81552c59b65f)
+![image](https://github.com/user-attachments/assets/93da8959-fad6-46e0-b10d-c646ded625ec)
+
+![image](https://github.com/user-attachments/assets/b0d44de6-647a-48c5-9fd3-1f119f447c19)
+
