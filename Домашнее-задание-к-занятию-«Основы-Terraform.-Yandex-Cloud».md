@@ -2,12 +2,17 @@
 standard!
 ![image](https://github.com/user-attachments/assets/4b115950-5dcb-4f80-9b31-9f2699fa68d9)
 ![image](https://github.com/user-attachments/assets/e50ae352-9954-48e0-b9c3-a96b2c12fb94)
+
 4 версии нет, выбрал первую, для нее минимум ядер 2.
+
 ![image](https://github.com/user-attachments/assets/23eae568-d8b4-4836-99b6-0f56b12dd7eb)
 ![image](https://github.com/user-attachments/assets/a7272102-7eaa-4b97-94bc-438ecaec534a)
 ![image](https://github.com/user-attachments/assets/a3fcbe3d-34eb-4c32-acb2-e6dddfd3ae1c)
+
 параметр определяющий гарантированную долю производительности, чем меньше процент производительности, тем дешевле тачка.
+
 ![image](https://github.com/user-attachments/assets/8eda4ed7-e07e-4b43-8098-d7d965ba63c4)
+
 параметр отвечающий за прерываемость, яндекс может в любой момент вырубить такую машину, если потребуются ресурсы, при выставленном true, при true тачка дешевле.
 
 ***
