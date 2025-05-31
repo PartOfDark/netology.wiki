@@ -26,3 +26,7 @@ standard!
 
 ***
 # Задание 4
+![image](https://github.com/user-attachments/assets/0089cc76-ac1c-443c-a0b6-8f62eabf66d4)
+
+***
+# Задание 5
