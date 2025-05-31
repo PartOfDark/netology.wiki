@@ -17,3 +17,8 @@ standard!
 
 ***
 # Задание 2
+
+![image](https://github.com/user-attachments/assets/4b831c0f-29bf-48e9-b0da-89216c859e41)
+
+***
+# Задание 3
