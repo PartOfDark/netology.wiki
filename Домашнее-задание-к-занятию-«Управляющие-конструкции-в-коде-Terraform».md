@@ -5,3 +5,7 @@
 
 ***
 # Задание 2
+![image](https://github.com/user-attachments/assets/3efcdc44-5584-4767-92ff-ca4981c07993)
+
+***
+# Задание 3
