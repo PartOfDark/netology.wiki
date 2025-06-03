@@ -13,3 +13,8 @@
 
 ***
 # Задание 4
+![image](https://github.com/user-attachments/assets/61a545d8-8c74-4f27-b3e8-a7f5905c8559)
+
+***
+# Задание 5
+
