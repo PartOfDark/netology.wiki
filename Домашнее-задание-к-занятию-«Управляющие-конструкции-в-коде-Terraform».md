@@ -17,4 +17,7 @@
 
 ***
 # Задание 5
+![image](https://github.com/user-attachments/assets/abcd7847-6aec-4fc4-b92d-8e468a3f88f2)
 
+***
+# Задание 6
