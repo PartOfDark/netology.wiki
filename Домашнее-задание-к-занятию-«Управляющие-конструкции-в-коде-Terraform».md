@@ -20,4 +20,6 @@
 ![image](https://github.com/user-attachments/assets/abcd7847-6aec-4fc4-b92d-8e468a3f88f2)
 
 ***
-# Задание 6
+# Задание 8
+${i["name"]} ansible_host=${i["network_interface"][0]["nat_ip_address"] platform_id=${i["platform_id "]}}
+скобки {} косячные
