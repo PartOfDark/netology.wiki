@@ -1,0 +1,4 @@
+# Задание 1
+![image](https://github.com/user-attachments/assets/b9ec880f-362f-4f77-b16d-253f29d91a77)
+
+![image](https://github.com/user-attachments/assets/546056b8-1441-41d8-b831-d6c3e7969050)
