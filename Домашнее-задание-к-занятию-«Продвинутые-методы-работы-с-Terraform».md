@@ -20,3 +20,15 @@
 
 ***
 # Задание 3
+
+![image](https://github.com/user-attachments/assets/8b13efa4-56b9-4646-ac2c-5a3fa3fc70f9)
+
+![image](https://github.com/user-attachments/assets/1e37cebe-a05b-4d54-ae72-182219ab416a)
+
+![image](https://github.com/user-attachments/assets/cff98677-a2c9-465c-9c4e-da2ea9dbacc5)
+
+![image](https://github.com/user-attachments/assets/312dcb07-cea7-451a-9a0f-0809d5d2de9a)
+
+![image](https://github.com/user-attachments/assets/f4b4b518-f79a-43ba-afd6-11e5e5ede8d2)
+
+![image](https://github.com/user-attachments/assets/86547d79-010e-4aa6-9bdd-749788a9c986)
