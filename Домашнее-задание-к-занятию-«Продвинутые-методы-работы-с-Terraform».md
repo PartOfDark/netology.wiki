@@ -32,3 +32,10 @@
 ![image](https://github.com/user-attachments/assets/f4b4b518-f79a-43ba-afd6-11e5e5ede8d2)
 
 ![image](https://github.com/user-attachments/assets/86547d79-010e-4aa6-9bdd-749788a9c986)
+
+***
+# Задание 4
+
+![image](https://github.com/user-attachments/assets/1afa8df7-5cb2-4430-9067-86ceca2d884a)
+
+![image](https://github.com/user-attachments/assets/1af83638-b3a2-4863-9711-025ca53d416f)
