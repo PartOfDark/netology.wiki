@@ -50,4 +50,9 @@
 ***
 # Задание 7
 
+![image](https://github.com/user-attachments/assets/5ca42b3b-18c5-46ee-a00a-f2dbf1e2600f)
+
+![image](https://github.com/user-attachments/assets/91a808e9-6fa8-4b98-a1b9-54f50dc59101)
+
+![image](https://github.com/user-attachments/assets/af060b24-a462-46ed-be29-a420fc8a318b)
 
