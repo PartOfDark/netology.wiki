@@ -39,3 +39,15 @@
 ![image](https://github.com/user-attachments/assets/1afa8df7-5cb2-4430-9067-86ceca2d884a)
 
 ![image](https://github.com/user-attachments/assets/1af83638-b3a2-4863-9711-025ca53d416f)
+
+***
+# Задание 6
+
+![image](https://github.com/user-attachments/assets/c5637252-356f-45d2-9629-719e581905ad)
+
+![image](https://github.com/user-attachments/assets/ae08b56e-fc4e-4e8b-b4cd-a6697ef04a80)
+
+***
+# Задание 7
+
+
