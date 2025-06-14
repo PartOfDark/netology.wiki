@@ -28,3 +28,9 @@ terraform_unused_declarations
 ![image](https://github.com/user-attachments/assets/0de3f773-73c9-47f6-b173-98cdc569f57e)
 
 ![image](https://github.com/user-attachments/assets/5aa607b4-deb9-4dfa-946a-7c1e674a78c4)
+
+На сколько понял, нужно было отправить ПР в основной репозиторий, а не в свой форк, но через ui не получается, т.к. имя отличное от оригинала. В общем, адекватно не понимаю как разрулить то, что сделал, но вот ПР в моей репе: https://github.com/PartOfDark/ter-homework-01/pull/1
+***
+
+# Задание №4
+
