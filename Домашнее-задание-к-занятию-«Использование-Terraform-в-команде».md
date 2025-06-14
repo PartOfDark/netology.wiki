@@ -21,3 +21,10 @@ terraform_unused_declarations
 ***
 
 # Задание №3
+![image](https://github.com/user-attachments/assets/0aa38205-8cc1-45c8-8217-fb47265b6d14)
+
+![image](https://github.com/user-attachments/assets/4725a92f-bd70-4a84-a9e5-ad0d56aa2723)
+
+![image](https://github.com/user-attachments/assets/0de3f773-73c9-47f6-b173-98cdc569f57e)
+
+![image](https://github.com/user-attachments/assets/5aa607b4-deb9-4dfa-946a-7c1e674a78c4)
