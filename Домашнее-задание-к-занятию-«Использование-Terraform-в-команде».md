@@ -33,4 +33,5 @@ terraform_unused_declarations
 ***
 
 # Задание №4
+![image](https://github.com/user-attachments/assets/beda5bb2-ccba-4145-9773-ec3becf36a9e)
 
